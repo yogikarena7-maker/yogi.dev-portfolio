@@ -1,0 +1,1854 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0a09">
+  <title>Yogi Karena | Native Android Architect &amp; Software Developer</title>
+  <meta name="description" content="Yogi Karena builds native Android apps with Kotlin and Jetpack Compose, secure Gemini AI systems, spatial 3D WebGL experiences, and PHP/MySQL platforms. Rajkot, India.">
+  <meta name="author" content="Yogi Karena">
+  <meta property="og:title" content="Yogi Karena | Native Android Architect &amp; Software Developer">
+  <meta property="og:description" content="Native Android engineering, Gemini AI integrations, 3D WebGL sites, and relational full-stack platforms.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./mask.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <!-- SVG Warm Orange / Obsidian Duotone Filter for Real Portrait Lens -->
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <filter id="duo" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0.33 0.5 0.17 0 0  0.33 0.5 0.17 0 0  0.33 0.5 0.17 0 0  0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0.06 0.25 0.72 1.0"/>
+        <feFuncG type="table" tableValues="0.05 0.10 0.30 0.45"/>
+        <feFuncB type="table" tableValues="0.04 0.06 0.12 0.20"/>
+      </feComponentTransfer>
+    </filter>
+  </svg>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <div aria-hidden="true" class="grain-overlay"></div>
+
+  <!-- Floating Glass Navigation -->
+  <header class="site-nav" id="site-nav">
+    <div class="site-nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="nav-brand-dot" aria-hidden="true"></span>
+        Yogi Karena
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#work" class="nav-link" data-nav="work">Work</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+        <a href="#journey" class="nav-link" data-nav="journey">Journey</a>
+        <a href="#skills" class="nav-link" data-nav="skills">Skills</a>
+        <a href="#terminal" class="nav-link" data-nav="terminal">Terminal</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="nav-cta">
+          Let&apos;s talk
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+      <a href="#work">Work <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#about">About <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#journey">Journey <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#skills">Skills <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#terminal">Terminal <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#contact">Let&apos;s talk <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- =====================================================================
+         HERO — 3D Obsidian Shard & Orbiting Rings + Kinetic Title + Integrated Shelf & Letter
+         ===================================================================== -->
+    <section id="top" class="hero" aria-label="Hero showcase">
+      <div aria-hidden="true" class="hero-grid"></div>
+      <div aria-hidden="true" class="hero-glow"></div>
+      <div aria-hidden="true" class="hero-canvas-wrap" id="hero-canvas-wrap">
+        <canvas id="hero-webgl"></canvas>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-meta-bar">
+          <span class="hero-status">
+            <span aria-hidden="true" class="ping-dot">
+              <span class="ping-dot-ring"></span>
+              <span class="ping-dot-core"></span>
+            </span>
+            Native Android &middot; AI Systems &middot; Full-Stack
+          </span>
+          <span>Rajkot, India &middot; Immediate availability</span>
+        </div>
+
+        <div class="hero-main">
+          <p class="hero-eyebrow">Clean architecture. Secure code. Shipped builds.</p>
+
+          <h1 class="hero-title" aria-label="Yogi Karena.">
+            <span class="hero-word" aria-hidden="true" data-kinetic="Yogi"></span>
+            <span class="hero-word" aria-hidden="true" data-kinetic="Karena."></span>
+          </h1>
+
+          <div class="hero-lower-grid">
+            <div class="hero-copy-col">
+              <p class="hero-bio">
+                I build native Android apps, secure Gemini AI systems, spatial 3D WebGL experiences, and robust relational web architectures.
+              </p>
+              <div class="hero-ctas">
+                <a href="#work" class="pill-btn">
+                  Explore my work
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <a href="#contact" class="pill-btn pill-btn--outline">
+                  Start a conversation
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Integrated Interactive Widgets from index.zip (3D Book Shelf + Typewriter Letter) -->
+            <div class="hero-dock">
+              <aside class="shelf" aria-label="Selected work book shelf">
+                <div class="shelf-window">
+                  <div class="shelf-track">
+                    <div class="slide">
+                      <a href="#project-zenda" class="book book-a" aria-label="Jump to Zenda Remastered case study">
+                        <span class="book-title">Zenda<br>Remas-<br>tered</span>
+                        <div class="book-art">
+                          <svg class="art-path" viewBox="0 0 60 44" preserveAspectRatio="none">
+                            <path d="M4 5c20-5 34 3 27 12S7 26 20 35s27 3 36-3" fill="none" stroke="#a590e3" stroke-width="7" stroke-linecap="round"/>
+                          </svg>
+                        </div>
+                        <span class="book-by">Yogi Karena</span>
+                      </a>
+                    </div>
+
+                    <div class="slide">
+                      <a href="#project-meridian" class="book book-d" aria-label="Jump to Meridian 3D case study">
+                        <span class="book-title">Meri-<br>dian<br>3D</span>
+                        <div class="book-art art-meridian">
+                          <svg viewBox="0 0 60 44" width="100%" height="100%">
+                            <ellipse cx="30" cy="22" rx="22" ry="11" transform="rotate(-24 30 22)" fill="none" stroke="#ff6a2b" stroke-width="2.5"/>
+                            <ellipse cx="30" cy="22" rx="18" ry="8" transform="rotate(28 30 22)" fill="none" stroke="#f2ece4" stroke-opacity="0.55" stroke-width="1.5"/>
+                            <circle cx="30" cy="22" r="7" fill="#0d0c0b" stroke="#f2ece4" stroke-opacity="0.25"/>
+                          </svg>
+                        </div>
+                        <span class="book-by">Yogi Karena</span>
+                      </a>
+                    </div>
+
+                    <div class="slide">
+                      <a href="#project-humanizeai" class="book book-e" aria-label="Jump to HumanizeAI case study">
+                        <span class="book-title">Human-<br>ize<br>AI</span>
+                        <div class="book-art art-humanize">
+                          <span class="hl-red"></span>
+                          <span></span>
+                          <span class="hl-teal"></span>
+                        </div>
+                        <span class="book-by">Yogi Karena</span>
+                      </a>
+                    </div>
+
+                    <div class="slide">
+                      <a href="#project-univibe" class="book book-b" aria-label="Jump to UniVibe case study">
+                        <span class="book-title">UniVibe,<br>Campus<br>Events</span>
+                        <div class="book-art art-dots"></div>
+                        <span class="book-by">Yogi Karena</span>
+                      </a>
+                    </div>
+
+                    <div class="slide">
+                      <a href="#project-nimbus" class="book book-c" aria-label="Jump to Nimbus Weather case study">
+                        <span class="book-title">Nim-<br>bus.<br>Sky</span>
+                        <div class="book-art art-coin"></div>
+                        <span class="book-by">Yogi Karena</span>
+                      </a>
+                    </div>
+
+                    <div class="slide">
+                      <a href="#project-quiverstep" class="book book-f" aria-label="Jump to Quiverstep game case study">
+                        <span class="book-title">Quiver-<br>step<br>Game</span>
+                        <div class="book-art art-quiver">
+                          <svg viewBox="0 0 60 44" width="100%" height="100%">
+                            <circle cx="44" cy="14" r="8" fill="#d9c6a5" fill-opacity="0.7"/>
+                            <path d="M10 34 40 16M33 15l7 1-3 6" fill="none" stroke="#ff9a1f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                        </div>
+                        <span class="book-by">Yogi Karena</span>
+                      </a>
+                    </div>
+
+                    <div class="slide">
+                      <a href="#project-aureus" class="book book-g" aria-label="Jump to AUREUS 3D Coin Flip showcase">
+                        <span class="book-title">Aureus<br>3D<br>Studio</span>
+                        <div class="book-art art-aureus"></div>
+                        <span class="book-by">Yogi Karena</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="shelf-dots" role="tablist" aria-label="Switch featured project book">
+                    <button type="button" class="shelf-dot is-active" data-shelf-index="0" aria-label="Show Zenda Remastered"></button>
+                    <button type="button" class="shelf-dot" data-shelf-index="1" aria-label="Show Meridian 3D"></button>
+                    <button type="button" class="shelf-dot" data-shelf-index="2" aria-label="Show HumanizeAI"></button>
+                    <button type="button" class="shelf-dot" data-shelf-index="3" aria-label="Show UniVibe"></button>
+                    <button type="button" class="shelf-dot" data-shelf-index="4" aria-label="Show Nimbus Weather"></button>
+                    <button type="button" class="shelf-dot" data-shelf-index="5" aria-label="Show Quiverstep"></button>
+                    <button type="button" class="shelf-dot" data-shelf-index="6" aria-label="Show AUREUS 3D"></button>
+                  </div>
+                </div>
+
+                <div class="shelf-cap">
+                  <span class="cap-label">The Latest Build</span>
+                  <span class="cap-end">
+                    <span class="cap-tags">Kotlin <i aria-hidden="true">/</i> Compose</span>
+                    <a class="cap-go" href="https://zenda-website-phi.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Zenda Remastered">
+                      <svg viewBox="0 0 12 12" aria-hidden="true">
+                        <path d="M3 9l6-6M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </a>
+                  </span>
+                </div>
+              </aside>
+
+              <aside class="letter" aria-label="A letter to tomorrow">
+                <div class="letter-card">
+                  <p class="letter-head" aria-hidden="true">A letter to tomorrow</p>
+                  <a class="stamp" href="mailto:yogikarena7@gmail.com" aria-label="Seal and send: email Yogi Karena">
+                    <span aria-hidden="true">Seal &amp;<br>Send</span>
+                  </a>
+                  <p class="sr-only">
+                    Dear tomorrow, I will architect the data flow before I draw the first screen. I will keep every token in the Keystore and every query prepared. I will ship verified, runnable builds, not promises. I will say yes to the internship and deliver on day one.
+                  </p>
+                  <p class="letter-body" aria-hidden="true"><span class="typed">Dear tomorrow,&#10;I will architect the data flow before I draw the first screen.</span><span class="caret"></span></p>
+                  <p class="letter-foot" aria-hidden="true">Letter 01 / 04</p>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-foot-bar">
+          <a href="#about" class="hero-scroll-link">
+            Scroll to discover
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <span>BCA candidate &middot; Semester 5 completed</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 00 — ACADEMIC & PROJECT MILESTONES STRIP
+         ===================================================================== -->
+    <section class="container stats-section" aria-label="Academic and project milestones">
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <p class="stat-value">
+            <span data-countup="7.36" data-decimals="2">7.36</span>
+            <span class="stat-suffix">/10</span>
+          </p>
+          <p class="stat-label">CGPA in BCA (Semesters 1 to 4, Saurashtra University)</p>
+        </div>
+
+        <div class="stat-card">
+          <p class="stat-value">
+            <span data-countup="94.99" data-decimals="2">94.99</span>
+            <span class="stat-suffix">%ile</span>
+          </p>
+          <p class="stat-label">in HSC (12th Board Examination, 85% overall)</p>
+        </div>
+
+        <div class="stat-card">
+          <p class="stat-value">
+            <span data-countup="100" data-decimals="0">100</span>
+            <span class="stat-suffix">+</span>
+          </p>
+          <p class="stat-label">test registrations handled seamlessly in UniVibe</p>
+        </div>
+
+        <a href="#work" class="stat-cta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M7 17 17 7M8 7h9v9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="stat-cta-text">
+            The work.<br>
+            The real-world impact.
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 01 — ABOUT (Real Photo Cutout with Duotone X-Ray Lens + 3D Tilt)
+         ===================================================================== -->
+    <section id="about" class="container section-pad">
+      <div class="section-label">
+        <span><span class="section-label-idx">01</span> / The person behind the work</span>
+        <span class="section-label-note">A connected perspective</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <div class="portrait-card-wrap">
+            <div class="tilt" data-tilt-max="12">
+              <div class="tilt-inner portrait-card">
+                <div aria-hidden="true" class="portrait-card-glow"></div>
+
+                <div class="portrait-card-frame" id="portrait-lens-frame">
+                  <div class="portrait-bg-type" aria-hidden="true">
+                    <span class="portrait-bg-word portrait-bg-word--top">YOGI</span>
+                    <span class="portrait-bg-word portrait-bg-word--mid">KARENA</span>
+                  </div>
+
+                  <div class="portrait-real">
+                    <img
+                      src="./img/yogi-cutout.webp"
+                      width="900"
+                      height="1219"
+                      alt="Portrait of Yogi Karena in round glasses, a navy blazer and a light blue shirt"
+                    >
+                    <div class="portrait-lens" id="portrait-lens" aria-hidden="true">
+                      <img class="portrait-duo" src="./img/yogi-cutout.webp" width="900" height="1219" alt="">
+                      <div class="portrait-xray">
+                        <span class="portrait-bg-word portrait-bg-word--top">YOGI</span>
+                        <span class="portrait-bg-word portrait-bg-word--mid">KARENA</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <span class="portrait-hint" aria-hidden="true">Hover X-Ray Lens</span>
+                  <div aria-hidden="true" class="tilt-glare"></div>
+                </div>
+
+                <span class="portrait-badge-top">Kotlin &middot; Compose</span>
+                <span class="portrait-badge-side">Gemini AI</span>
+
+                <div class="portrait-nameplate">
+                  <div>
+                    <p class="portrait-name">Yogi Karena</p>
+                    <p class="portrait-loc">Rajkot, India</p>
+                  </div>
+                  <span class="portrait-status">
+                    <span aria-hidden="true" class="portrait-status-dot"></span>
+                    Available
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="reveal">
+            <h2 class="section-heading">
+              Clean architecture is the starting point.
+              <span class="accent-text">Solid execution is the point.</span>
+            </h2>
+            <p class="about-lead">
+              I connect native mobile engineering, AI APIs, and relational systems.
+            </p>
+            <p class="about-body">
+              I build native Android apps with Kotlin and Jetpack Compose, interactive 3D and AI-driven web applications, PHP/MySQL platforms, and credential-hardened Gemini integrations. The approach: clean architecture, verified security boundaries, and shipping runnable builds.
+            </p>
+          </div>
+
+          <div class="reveal" data-reveal-delay="120">
+            <div class="discipline-box">
+              <div class="discipline-meta">
+                <span>Three disciplines. One perspective.</span>
+                <span aria-hidden="true" id="discipline-counter">01 / 03</span>
+              </div>
+
+              <div class="discipline-tabs" role="tablist" aria-label="Explore my disciplines">
+                <button
+                  type="button"
+                  role="tab"
+                  class="discipline-tab"
+                  id="discipline-tab-android"
+                  aria-selected="true"
+                  aria-controls="discipline-panel"
+                  tabindex="0"
+                  data-discipline-index="0"
+                >
+                  Android
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  class="discipline-tab"
+                  id="discipline-tab-ai"
+                  aria-selected="false"
+                  aria-controls="discipline-panel"
+                  tabindex="-1"
+                  data-discipline-index="1"
+                >
+                  AI &amp; APIs
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  class="discipline-tab"
+                  id="discipline-tab-fullstack"
+                  aria-selected="false"
+                  aria-controls="discipline-panel"
+                  tabindex="-1"
+                  data-discipline-index="2"
+                >
+                  Full-Stack
+                </button>
+              </div>
+
+              <div
+                id="discipline-panel"
+                role="tabpanel"
+                aria-labelledby="discipline-tab-android"
+                class="discipline-panel"
+              >
+                <p class="discipline-eyebrow">Native Android architecture</p>
+                <h3 class="discipline-title">Build with native precision.</h3>
+                <p class="discipline-copy">
+                  Native mobile experiences require uncompromising architectural discipline. I build with Kotlin, declarative Jetpack Compose UI, Room persistence with Kotlin Flow, Coroutines for asynchronous work, and Android Keystore for token defense.
+                </p>
+                <ul class="tag-list">
+                  <li class="tag-chip">Kotlin</li>
+                  <li class="tag-chip">Jetpack Compose</li>
+                  <li class="tag-chip">Material 3</li>
+                  <li class="tag-chip">Room DAO &amp; Entities</li>
+                  <li class="tag-chip">MVVM</li>
+                  <li class="tag-chip">Coroutines</li>
+                  <li class="tag-chip">Keystore</li>
+                  <li class="tag-chip">WorkManager</li>
+                </ul>
+                <a
+                  href="https://github.com/yogikarena7-maker/Agenda-app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-link"
+                >
+                  Inspect Zenda Remastered source
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02 — SELECTED WORK SHOWCASE
+         ===================================================================== -->
+    <section id="work" class="container section-pad">
+      <div class="section-label">
+        <span><span class="section-label-idx">02</span> / Selected work</span>
+        <span class="section-label-note">Built. Verified. Shipped as code.</span>
+      </div>
+
+      <div class="work-header reveal">
+        <h2 class="section-heading">
+          Ideas are a start.<br>
+          <span class="accent-text">This is the work.</span>
+        </h2>
+        <p class="work-subcopy">
+          From native Android architecture with Gemini AI and real-time 3D WebGL worlds to hybrid AI writing detection and relational event portals. Real projects, live and linked.
+        </p>
+      </div>
+
+      <div class="work-toolbar reveal" data-reveal-delay="80">
+        <div class="filter-pills" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-pill is-active" data-filter="all">
+            All Builds <span>07</span>
+          </button>
+          <button type="button" class="filter-pill" data-filter="android-ai">
+            Android &amp; AI <span>02</span>
+          </button>
+          <button type="button" class="filter-pill" data-filter="interactive">
+            WebGL &amp; Interactive <span>03</span>
+          </button>
+          <button type="button" class="filter-pill" data-filter="fullstack">
+            Full-Stack &amp; Web <span>02</span>
+          </button>
+        </div>
+        <span class="work-count" id="work-count">Showing 07 of 07 projects</span>
+      </div>
+
+      <div class="featured-list" id="featured-projects">
+        <!-- 01: Zenda Remastered -->
+        <article class="featured-project" data-category="android-ai" id="project-zenda">
+          <div class="featured-media reveal">
+            <div class="tilt" data-tilt-max="5">
+              <div class="tilt-inner">
+                <a
+                  href="https://zenda-website-phi.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open the live Zenda Remastered site"
+                  class="browser-frame-link"
+                  data-cursor-badge="LIVE ↗"
+                >
+                  <div class="browser-chrome">
+                    <span aria-hidden="true" class="chrome-dots"><span></span><span></span><span></span></span>
+                    <span class="chrome-url">zenda-website-phi.vercel.app</span>
+                    <svg class="chrome-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="browser-screen">
+                    <img
+                      src="./img/projects/zenda-flow.jpg"
+                      width="1024"
+                      height="487"
+                      alt="Zenda AI agenda for Android website with Your day, in flow. headline, Download for Android button, and phone mockup"
+                      loading="lazy"
+                    >
+                    <div aria-hidden="true" class="tilt-glare"></div>
+                  </div>
+                </a>
+                <div class="frame-toolbar">
+                  <span>Android Kotlin &amp; Jetpack Compose &middot; 3-screen suite</span>
+                  <button type="button" class="inspect-trigger" data-inspect="zenda">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M10 2h4v4M6 14H2v-4M14 2l-4.5 4.5M2 14l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Inspect architecture &amp; screens
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-info reveal" data-reveal-delay="120">
+            <div class="project-kicker">
+              <span class="project-num">01</span>
+              <span class="project-eyebrow">Flagship Android &amp; AI engineering &middot; 2024&ndash;2026</span>
+            </div>
+            <h3 class="project-title">Zenda Remastered</h3>
+            <p class="project-subtitle">AI smart agenda &amp; email assistant</p>
+            <p class="project-desc">
+              A native Android app (Kotlin, Jetpack Compose, Material 3, Room) with a custom &ldquo;Kinetic Obsidian&rdquo; design language. Gemini Flash parses natural-language agenda requests with multi-model failover and exponential backoff, while the Inbox Engine triages Gmail and drafts contextual replies across 4 selectable tones. The companion site hosts the verified release APK.
+            </p>
+            <ul class="tag-list">
+              <li class="tag-chip">Kotlin</li>
+              <li class="tag-chip">Jetpack Compose</li>
+              <li class="tag-chip">Gemini Flash</li>
+              <li class="tag-chip">Google OAuth2</li>
+              <li class="tag-chip">Room</li>
+            </ul>
+            <details class="deep-dive">
+              <summary>
+                Inside the Zenda security &amp; Gemini AI architecture
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M8 3v10M3 8h10" stroke-linecap="round"/>
+                </svg>
+              </summary>
+              <p class="deep-dive-body">
+                OAuth2 refresh tokens are hardware-bound using Android Keystore and EncryptedSharedPreferences. Prompts enforce structured JSON output schemas, automatic multi-model failover with exponential backoff on quota limits, and mandatory human-in-the-loop review before any outbound email or schedule mutation.
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://zenda-website-phi.vercel.app" target="_blank" rel="noopener noreferrer" class="pill-btn">
+                Live site
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="https://github.com/yogikarena7-maker/Agenda-app" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn--outline">
+                GitHub repository
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02: Meridian — Spatial Design Studio -->
+        <article class="featured-project is-reversed" data-category="interactive" id="project-meridian">
+          <div class="featured-media reveal">
+            <div class="tilt" data-tilt-max="5">
+              <div class="tilt-inner">
+                <a
+                  href="https://interactive-site-omega.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open the live Meridian Spatial Design Studio site"
+                  class="browser-frame-link"
+                  data-cursor-badge="LIVE ↗"
+                >
+                  <div class="browser-chrome">
+                    <span aria-hidden="true" class="chrome-dots"><span></span><span></span><span></span></span>
+                    <span class="chrome-url">interactive-site-omega.vercel.app</span>
+                    <svg class="chrome-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="browser-screen">
+                    <img
+                      src="./img/projects/meridian-spatial.jpg"
+                      width="1024"
+                      height="488"
+                      alt="Meridian Spatial Design Studio WebGL hero showing glossy black 3D orb with glowing amber orbital rings and headline Worlds you can feel"
+                      loading="lazy"
+                    >
+                    <div aria-hidden="true" class="tilt-glare"></div>
+                  </div>
+                </a>
+                <div class="frame-toolbar">
+                  <span>Real-time WebGL &amp; Three.js spatial studio</span>
+                  <button type="button" class="inspect-trigger" data-inspect="meridian">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M10 2h4v4M6 14H2v-4M14 2l-4.5 4.5M2 14l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Inspect full preview
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-info reveal" data-reveal-delay="120">
+            <div class="project-kicker">
+              <span class="project-num">02</span>
+              <span class="project-eyebrow">Spatial 3D WebGL &amp; shaders &middot; 2026</span>
+            </div>
+            <h3 class="project-title">Meridian.</h3>
+            <p class="project-subtitle">Spatial design studio &amp; real-time 3D brand worlds</p>
+            <p class="project-desc">
+              An interactive spatial design studio experience engineered around real-time 3D WebGL scenes, hand-tuned lighting, and editorial serif typography (&ldquo;Worlds you can feel.&rdquo;). Structured across Manifesto, Selected Worlds (Aurelia watch configurator, Tidal Atlas, Noctis, Held Light, Kiln), and Capabilities chapters with a strict 60fps performance floor.
+            </p>
+            <ul class="tag-list">
+              <li class="tag-chip">Next.js</li>
+              <li class="tag-chip">Three.js / WebGL</li>
+              <li class="tag-chip">Custom Shaders</li>
+              <li class="tag-chip">60fps Motion</li>
+              <li class="tag-chip">Spatial UI</li>
+            </ul>
+            <details class="deep-dive">
+              <summary>
+                Inside the 60fps WebGL &amp; spatial motion architecture
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M8 3v10M3 8h10" stroke-linecap="round"/>
+                </svg>
+              </summary>
+              <p class="deep-dive-body">
+                Combines a persistent reflective 3D sphere and dual angled orbital rings with scroll-driven camera transitions, custom surface lighting, and modular showcases covering WebGL/WebGPU sites, 3D brand identities, and sensor-reactive installations.
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://interactive-site-omega.vercel.app/" target="_blank" rel="noopener noreferrer" class="pill-btn">
+                Live site
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <button type="button" class="pill-btn pill-btn--outline" data-inspect="meridian">
+                Preview details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03: HumanizeAI -->
+        <article class="featured-project" data-category="android-ai" id="project-humanizeai">
+          <div class="featured-media reveal">
+            <div class="tilt" data-tilt-max="5">
+              <div class="tilt-inner">
+                <a
+                  href="https://humanizer-ai-kohl.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open the live HumanizeAI site"
+                  class="browser-frame-link"
+                  data-cursor-badge="LIVE ↗"
+                >
+                  <div class="browser-chrome">
+                    <span aria-hidden="true" class="chrome-dots"><span></span><span></span><span></span></span>
+                    <span class="chrome-url">humanizer-ai-kohl.vercel.app</span>
+                    <svg class="chrome-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="browser-screen">
+                    <img
+                      src="./img/projects/humanize-ai.jpg"
+                      width="1024"
+                      height="487"
+                      alt="HumanizeAI web interface displaying headline Find what sounds like AI. Rewrite it to sound like you. and the 3-step Analyze, Highlight, Humanize workbench"
+                      loading="lazy"
+                    >
+                    <div aria-hidden="true" class="tilt-glare"></div>
+                  </div>
+                </a>
+                <div class="frame-toolbar">
+                  <span>Hybrid 65/35 NLP detector &amp; streaming rewriter</span>
+                  <button type="button" class="inspect-trigger" data-inspect="humanizeai">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M10 2h4v4M6 14H2v-4M14 2l-4.5 4.5M2 14l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Inspect full preview
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-info reveal" data-reveal-delay="120">
+            <div class="project-kicker">
+              <span class="project-num">03</span>
+              <span class="project-eyebrow">AI detection &amp; rewriting workbench &middot; 2026</span>
+            </div>
+            <h3 class="project-title">HumanizeAI</h3>
+            <p class="project-subtitle">Sentence-level AI detection &amp; natural rewriting</p>
+            <p class="project-desc">
+              A full-stack AI writing workbench (&ldquo;Find what sounds like AI. Rewrite it to sound like you.&rdquo;) guiding users through an interactive 3-step Analyze &rarr; Highlight &rarr; Humanize pipeline. Supports paste, sample injection, and .txt/.docx/.pdf uploads (50&ndash;5,000 words), per-sentence red/yellow attribution, tone &amp; edit-depth streaming rewrites, automatic re-scoring, local history, and dark/light themes.
+            </p>
+            <ul class="tag-list">
+              <li class="tag-chip">Next.js</li>
+              <li class="tag-chip">LLM Streaming</li>
+              <li class="tag-chip">65/35 Hybrid Scoring</li>
+              <li class="tag-chip">PDF / DOCX Parse</li>
+              <li class="tag-chip">Base UI</li>
+            </ul>
+            <details class="deep-dive">
+              <summary>
+                Inside the 65/35 hybrid scoring &amp; privacy pipeline
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M8 3v10M3 8h10" stroke-linecap="round"/>
+                </svg>
+              </summary>
+              <p class="deep-dive-body">
+                Blends five deterministic code-level statistical signals (35% weight: sentence-length variety, repeated structure, stock AI phrases, formal transitions, and personal voice) with language-model judgment (65% weight) for sentence-level reasons. Submissions remain stateless on the server while history lives solely in browser storage.
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://humanizer-ai-kohl.vercel.app/" target="_blank" rel="noopener noreferrer" class="pill-btn">
+                Live site
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <button type="button" class="pill-btn pill-btn--outline" data-inspect="humanizeai">
+                Preview details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04: QUIVERSTEP (Arrow Platformer Game) -->
+        <article class="featured-project is-reversed" data-category="interactive" id="project-quiverstep">
+          <div class="featured-media reveal">
+            <div class="tilt" data-tilt-max="5">
+              <div class="tilt-inner">
+                <a
+                  href="https://arrowbound-platform-quest.lovable.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Play QUIVERSTEP Arrow Platformer"
+                  class="browser-frame-link"
+                  data-cursor-badge="PLAY ↗"
+                >
+                  <div class="browser-chrome">
+                    <span aria-hidden="true" class="chrome-dots"><span></span><span></span><span></span></span>
+                    <span class="chrome-url">arrowbound-platform-quest.lovable.app</span>
+                    <svg class="chrome-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="browser-screen">
+                    <img
+                      src="./img/projects/quiverstep-game.jpg"
+                      width="1024"
+                      height="487"
+                      alt="QUIVERSTEP An Arrow Platformer game title screen with Play Campaign, Community Levels, Level Editor, and Leaderboard"
+                      loading="lazy"
+                    >
+                    <div aria-hidden="true" class="tilt-glare"></div>
+                  </div>
+                </a>
+                <div class="frame-toolbar">
+                  <span>Browser platformer &middot; Campaign, Editor &amp; Leaderboard</span>
+                  <button type="button" class="inspect-trigger" data-inspect="quiverstep">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M10 2h4v4M6 14H2v-4M14 2l-4.5 4.5M2 14l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Inspect full preview
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-info reveal" data-reveal-delay="120">
+            <div class="project-kicker">
+              <span class="project-num">04</span>
+              <span class="project-eyebrow">Interactive 2D Game &middot; Lovable &middot; 2026</span>
+            </div>
+            <h3 class="project-title">QUIVERSTEP</h3>
+            <p class="project-subtitle">An arrow platformer &mdash; every arrow is a step</p>
+            <p class="project-desc">
+              A tactical 2D arrow-platformer where every shot doubles as movement (&ldquo;Every arrow is a step. Spend them wisely.&rdquo;). Features a multi-stage Campaign, Community Levels, an interactive Level Editor, global Leaderboard, archer handle claiming, and responsive keyboard/mouse aiming with instant arrow recall.
+            </p>
+            <ul class="tag-list">
+              <li class="tag-chip">Lovable</li>
+              <li class="tag-chip">2D Game Physics</li>
+              <li class="tag-chip">Level Editor</li>
+              <li class="tag-chip">Community Levels</li>
+              <li class="tag-chip">Leaderboard</li>
+            </ul>
+            <details class="deep-dive">
+              <summary>
+                Inside the Quiverstep mechanics &amp; community loop
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M8 3v10M3 8h10" stroke-linecap="round"/>
+                </svg>
+              </summary>
+              <p class="deep-dive-body">
+                Combines WASD/Space platforming with hold-to-aim projectile physics, Q-key arrow recall, and R-key instant restarts. Players can build custom stages in the Level Editor and publish runs to the live Leaderboard.
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://arrowbound-platform-quest.lovable.app" target="_blank" rel="noopener noreferrer" class="pill-btn">
+                Play game
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <button type="button" class="pill-btn pill-btn--outline" data-inspect="quiverstep">
+                Preview details
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 05: AUREUS 3D Studio // 01 -->
+        <article class="featured-project" data-category="interactive" id="project-aureus">
+          <div class="featured-media reveal">
+            <div class="tilt" data-tilt-max="5">
+              <div class="tilt-inner">
+                <a
+                  href="https://flip-coin3dgame.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open the live AUREUS 3D Studio Coin Flip"
+                  class="browser-frame-link"
+                  data-cursor-badge="LIVE ↗"
+                >
+                  <div class="browser-chrome">
+                    <span aria-hidden="true" class="chrome-dots"><span></span><span></span><span></span></span>
+                    <span class="chrome-url">flip-coin3dgame.vercel.app</span>
+                    <svg class="chrome-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="browser-screen">
+                    <img
+                      src="./img/projects/aureus-gold.jpg"
+                      width="1024"
+                      height="487"
+                      alt="AUREUS 3D Studio Coin Flip showing Sovereign Gold coin, Heads and Tails counters, Points 1,275, and Free Flip or Call modes"
+                      loading="lazy"
+                    >
+                    <div aria-hidden="true" class="tilt-glare"></div>
+                  </div>
+                </a>
+                <div class="frame-toolbar">
+                  <span>3D Studio Coin Flip &middot; Gold, Platinum &amp; Rose</span>
+                  <button type="button" class="inspect-trigger" data-inspect="aureus">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M10 2h4v4M6 14H2v-4M14 2l-4.5 4.5M2 14l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Inspect 3 finishes
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-info reveal" data-reveal-delay="120">
+            <div class="project-kicker">
+              <span class="project-num">05</span>
+              <span class="project-eyebrow">3D Studio &amp; WebGL Physics &middot; 2026</span>
+            </div>
+            <h3 class="project-title">AUREUS 3D</h3>
+            <p class="project-subtitle">Next-gen 3D studio coin flip with metallic finishes</p>
+            <p class="project-desc">
+              A studio-grade 3D coin flip experience upgrading the earlier 3D CSS build with real-time metallic shaders across three selectable finishes: Sovereign Gold, Celestial Platinum, and Rose. Includes Free Flip, Call Heads, and Call Tails modes, streak multipliers, points tracking, and Spacebar physics triggers.
+            </p>
+            <ul class="tag-list">
+              <li class="tag-chip">Three.js / 3D</li>
+              <li class="tag-chip">Gold / Plat / Rose</li>
+              <li class="tag-chip">Call Modes</li>
+              <li class="tag-chip">Streak Scoring</li>
+              <li class="tag-chip">Web Audio</li>
+            </ul>
+            <details class="deep-dive">
+              <summary>
+                Inside the 3D metallic finishes &amp; call-streak engine
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M8 3v10M3 8h10" stroke-linecap="round"/>
+                </svg>
+              </summary>
+              <p class="deep-dive-body">
+                Switches dynamically between Gold, Platinum, and Rose material presets while preserving flip history pills, Heads/Tails percentage bars, best-streak multipliers, and tactile Spacebar controls.
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://flip-coin3dgame.vercel.app" target="_blank" rel="noopener noreferrer" class="pill-btn">
+                Live site
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <button type="button" class="pill-btn pill-btn--outline" data-inspect="aureus">
+                View Gold / Plat / Rose
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 06: UniVibe -->
+        <article class="featured-project is-reversed" data-category="fullstack" id="project-univibe">
+          <div class="featured-media reveal">
+            <div class="tilt" data-tilt-max="5">
+              <div class="tilt-inner">
+                <a
+                  href="https://github.com/yogikarena7-maker/univibe"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open the UniVibe GitHub repository"
+                  class="browser-frame-link"
+                  data-cursor-badge="REPO ↗"
+                >
+                  <div class="browser-chrome">
+                    <span aria-hidden="true" class="chrome-dots"><span></span><span></span><span></span></span>
+                    <span class="chrome-url">github.com/yogikarena7-maker/univibe</span>
+                    <svg class="chrome-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="browser-screen">
+                    <img
+                      src="./img/projects/univibe-campus.jpg"
+                      width="1024"
+                      height="486"
+                      alt="Campus Events home page titled Smart Campus Event Hub with event stats and a digital pass preview"
+                      loading="lazy"
+                    >
+                    <div aria-hidden="true" class="tilt-glare"></div>
+                  </div>
+                </a>
+                <div class="frame-toolbar">
+                  <span>8-table normalized relational schema &middot; PHP/MySQL</span>
+                  <button type="button" class="inspect-trigger" data-inspect="univibe">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M10 2h4v4M6 14H2v-4M14 2l-4.5 4.5M2 14l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Inspect full preview
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-info reveal" data-reveal-delay="120">
+            <div class="project-kicker">
+              <span class="project-num">06</span>
+              <span class="project-eyebrow">Backend &amp; relational architecture &middot; 2024</span>
+            </div>
+            <h3 class="project-title">UniVibe</h3>
+            <p class="project-subtitle">College event management system</p>
+            <p class="project-desc">
+              A PHP/MySQL portal that eliminated manual paper registrations for campus events, with session-based authentication and instant attendance exports. Built over an 8-table normalized schema with strict prepared statements for SQL injection prevention. Cut attendance tracking from 10 minutes to under 1 minute across 100+ verified test registrations.
+            </p>
+            <ul class="tag-list">
+              <li class="tag-chip">PHP</li>
+              <li class="tag-chip">MySQL</li>
+              <li class="tag-chip">8-table schema</li>
+              <li class="tag-chip">Prepared statements</li>
+              <li class="tag-chip">Sessions</li>
+            </ul>
+            <details class="deep-dive">
+              <summary>
+                Inside the 8-table normalized schema &amp; SQL defense
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M8 3v10M3 8h10" stroke-linecap="round"/>
+                </svg>
+              </summary>
+              <p class="deep-dive-body">
+                Models events, student profiles, passes, categories, registrations, and administrative sessions with foreign-key constraints, parameterized prepared statements across every query path, and instant CSV attendance reporting.
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://github.com/yogikarena7-maker/univibe" target="_blank" rel="noopener noreferrer" class="pill-btn">
+                GitHub repository
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <button type="button" class="pill-btn pill-btn--outline" data-inspect="univibe">
+                Preview details
+              </button>
+            </div>
+          </div>
+        </article>
+        <!-- 07: Nimbus Weather -->
+        <article class="featured-project" data-category="fullstack" id="project-nimbus">
+          <div class="featured-media reveal">
+            <div class="tilt" data-tilt-max="5">
+              <div class="tilt-inner">
+                <a
+                  href="https://src-r6evmbfkc-yogikarena7-3699.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open the live Nimbus Weather app"
+                  class="browser-frame-link"
+                  data-cursor-badge="LIVE ↗"
+                >
+                  <div class="browser-chrome">
+                    <span aria-hidden="true" class="chrome-dots"><span></span><span></span><span></span></span>
+                    <span class="chrome-url">src-r6evmbfkc-yogikarena7-3699.vercel.app</span>
+                    <svg class="chrome-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="browser-screen">
+                    <img
+                      src="./img/projects/nimbus-weather.jpg"
+                      width="1024"
+                      height="487"
+                      alt="Nimbus Weather app displaying 30 degrees Celsius Clear sky, hourly forecast strip, city search, and solar orb backdrop"
+                      loading="lazy"
+                    >
+                    <div aria-hidden="true" class="tilt-glare"></div>
+                  </div>
+                </a>
+                <div class="frame-toolbar">
+                  <span>Open-Meteo API &middot; Geolocation &amp; Dynamic Sky</span>
+                  <button type="button" class="inspect-trigger" data-inspect="nimbus">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M10 2h4v4M6 14H2v-4M14 2l-4.5 4.5M2 14l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Inspect full preview
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-info reveal" data-reveal-delay="120">
+            <div class="project-kicker">
+              <span class="project-num">07</span>
+              <span class="project-eyebrow">Full-Stack Weather &amp; Geolocation &middot; 2026</span>
+            </div>
+            <h3 class="project-title">Nimbus.</h3>
+            <p class="project-subtitle">Atmospheric real-time weather &amp; hourly forecast</p>
+            <p class="project-desc">
+              A sleek Next.js weather experience powered by Open-Meteo geocoding and live weather APIs. Features automatic geolocation, instant city search, &deg;C/&deg;F unit switching, hourly forecast strip, and a dynamic solar/sky backdrop that adapts to local conditions.
+            </p>
+            <ul class="tag-list">
+              <li class="tag-chip">Next.js</li>
+              <li class="tag-chip">Open-Meteo API</li>
+              <li class="tag-chip">Geolocation</li>
+              <li class="tag-chip">Hourly Forecast</li>
+              <li class="tag-chip">Dynamic Sky</li>
+            </ul>
+            <details class="deep-dive">
+              <summary>
+                Inside the Nimbus API &amp; geolocation pipeline
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M8 3v10M3 8h10" stroke-linecap="round"/>
+                </svg>
+              </summary>
+              <p class="deep-dive-body">
+                Routes city lookups and coordinate queries through server-side Next.js API endpoints with SWR caching, rendering local solar time, feels-like metrics, high/low bounds, and 24-hour condition strips.
+              </p>
+            </details>
+            <div class="project-actions">
+              <a href="https://src-r6evmbfkc-yogikarena7-3699.vercel.app/" target="_blank" rel="noopener noreferrer" class="pill-btn">
+                Live site
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <button type="button" class="pill-btn pill-btn--outline" data-inspect="nimbus">
+                Preview details
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <a
+        href="https://github.com/yogikarena7-maker"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="github-banner"
+      >
+        Explore all repositories on GitHub
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 — ACADEMIC FOUNDATION & JOURNEY TIMELINE
+         ===================================================================== -->
+    <section id="journey" class="container section-pad">
+      <div class="section-label">
+        <span><span class="section-label-idx">03</span> / Academic foundation</span>
+        <span class="section-label-note">A journey in motion</span>
+      </div>
+
+      <div class="journey-grid">
+        <div class="journey-sticky">
+          <h2 class="section-heading">
+            Started with logic.
+            <span class="accent-text">Kept building deeper.</span>
+          </h2>
+          <p class="journey-sub">
+            Scroll to travel the route, from board exams in Gujarat to shipping Android, AI, and spatial web builds.
+          </p>
+
+          <div aria-hidden="true" class="journey-counter">
+            <span class="journey-step-num" id="journey-step-num">01</span>
+            <span class="journey-step-meta">
+              / 05<br>
+              <span class="journey-step-year" id="journey-step-year">2021</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="journey-track" id="journey-track">
+          <div aria-hidden="true" class="journey-rail">
+            <div class="journey-rail-fill"></div>
+            <span class="journey-rail-dot"></span>
+          </div>
+
+          <ol class="journey-list" id="journey-list">
+            <li class="journey-item" data-year="2021" data-reached="true">
+              <span aria-hidden="true" class="journey-node"></span>
+              <div class="journey-card">
+                <p class="journey-year">2021</p>
+                <h3 class="journey-title">SSC, 10th Board Examination</h3>
+                <p class="journey-org">Gujarat Board</p>
+                <p class="journey-body">
+                  Achieved 91.00 percentile (79%). Established a core foundation in mathematics, analytical reasoning, and computer science basics.
+                </p>
+                <p class="journey-badge">91.00 percentile &middot; 79%</p>
+              </div>
+            </li>
+
+            <li class="journey-item" data-year="2023" data-reached="false">
+              <span aria-hidden="true" class="journey-node"></span>
+              <div class="journey-card">
+                <p class="journey-year">2023</p>
+                <h3 class="journey-title">HSC, 12th Board Examination</h3>
+                <p class="journey-org">Gujarat Board</p>
+                <p class="journey-body">
+                  Achieved 94.99 percentile (85%). Dedicated focus on advanced problem solving, algorithm design, and structured computing.
+                </p>
+                <p class="journey-badge">94.99 percentile &middot; 85%</p>
+              </div>
+            </li>
+
+            <li class="journey-item" data-year="2024&ndash;27" data-reached="false">
+              <span aria-hidden="true" class="journey-node"></span>
+              <div class="journey-card">
+                <p class="journey-year">2024&ndash;27</p>
+                <h3 class="journey-title">Bachelor of Computer Applications</h3>
+                <p class="journey-org">R.P. Bhalodia College of Commerce &amp; Management, Saurashtra University</p>
+                <p class="journey-body">
+                  Completed Semester 5 with CGPA 7.36 / 10 (up to Semester 4). Architected Zenda Remastered, UniVibe, Meridian, and HumanizeAI alongside coursework.
+                </p>
+                <p class="journey-badge">CGPA 7.36 / 10 &middot; Semester 5 completed</p>
+              </div>
+            </li>
+
+            <li class="journey-item" data-year="Today" data-reached="false">
+              <span aria-hidden="true" class="journey-node"></span>
+              <div class="journey-card">
+                <p class="journey-year">Today</p>
+                <h3 class="journey-title">Immediate availability for software internships</h3>
+                <p class="journey-org">Open to opportunities</p>
+                <p class="journey-body">
+                  Actively seeking full-time software engineering and Android development internship roles. Ready to deliver verified code on day one.
+                </p>
+                <p class="journey-badge">Immediate start &middot; Full-time internship</p>
+              </div>
+            </li>
+
+            <li class="journey-item" data-year="Next" data-reached="false">
+              <span aria-hidden="true" class="journey-node"></span>
+              <div class="journey-card">
+                <p class="journey-year">Next</p>
+                <h3 class="journey-title">Production impact &amp; scaled architecture</h3>
+                <p class="journey-org">The next chapter</p>
+                <p class="journey-body">
+                  Joining an engineering team to build resilient Android applications, secure AI capabilities, and scalable full-stack software.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 — SKILLS MATRIX & WORKFLOW
+         ===================================================================== -->
+    <section id="skills" class="container section-pad">
+      <div class="section-label">
+        <span><span class="section-label-idx">04</span> / How I think &amp; work</span>
+        <span class="section-label-note">Depth meets perspective</span>
+      </div>
+
+      <div class="work-header reveal">
+        <h2 class="section-heading">
+          How I work.<br>
+          <span class="accent-text">From idea to impact.</span>
+        </h2>
+        <p class="work-subcopy">
+          The full stack behind the builds, grouped by where it sits in the system.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-card-top">
+            <span>Core proficiency</span>
+            <span aria-hidden="true" class="skill-card-idx">01</span>
+          </div>
+          <h3 class="skill-card-title">Languages</h3>
+          <p class="skill-card-note">Clean syntax, type safety, and modern standards.</p>
+          <ul class="skill-pills">
+            <li class="skill-pill">Kotlin</li>
+            <li class="skill-pill">PHP</li>
+            <li class="skill-pill">JavaScript (ES6+)</li>
+            <li class="skill-pill">SQL</li>
+            <li class="skill-pill">TypeScript</li>
+            <li class="skill-pill">HTML5 / CSS3</li>
+            <li class="skill-pill">Python (basic)</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" data-reveal-delay="90">
+          <div class="skill-card-top">
+            <span>Mobile ecosystem</span>
+            <span aria-hidden="true" class="skill-card-idx">02</span>
+          </div>
+          <h3 class="skill-card-title">Android Ecosystem</h3>
+          <p class="skill-card-note">Native UI, asynchronous pipelines, and local caching.</p>
+          <ul class="skill-pills">
+            <li class="skill-pill">Jetpack Compose</li>
+            <li class="skill-pill">Material 3</li>
+            <li class="skill-pill">Room (DAO, Entities, Flow)</li>
+            <li class="skill-pill">MVVM Architecture</li>
+            <li class="skill-pill">Kotlin Coroutines</li>
+            <li class="skill-pill">LiveData</li>
+            <li class="skill-pill">AlarmManager</li>
+            <li class="skill-pill">WorkManager</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" data-reveal-delay="180">
+          <div class="skill-card-top">
+            <span>Intelligence &amp; defense</span>
+            <span aria-hidden="true" class="skill-card-idx">03</span>
+          </div>
+          <h3 class="skill-card-title">AI, APIs &amp; Security</h3>
+          <p class="skill-card-note">Secure integrations with hardware-backed encryption.</p>
+          <ul class="skill-pills">
+            <li class="skill-pill">Gemini Flash API</li>
+            <li class="skill-pill">Gmail API</li>
+            <li class="skill-pill">Google Calendar API</li>
+            <li class="skill-pill">Google OAuth 2.0</li>
+            <li class="skill-pill">Android Keystore</li>
+            <li class="skill-pill">EncryptedSharedPreferences</li>
+            <li class="skill-pill">Human-in-the-loop review</li>
+            <li class="skill-pill">Prepared Statements</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-card-top">
+            <span>Data systems</span>
+            <span aria-hidden="true" class="skill-card-idx">04</span>
+          </div>
+          <h3 class="skill-card-title">Databases &amp; Backend</h3>
+          <p class="skill-card-note">Relational integrity, zero CDN reliance, sub-second query speed.</p>
+          <ul class="skill-pills">
+            <li class="skill-pill">MySQL (8-table normalized)</li>
+            <li class="skill-pill">Room Database</li>
+            <li class="skill-pill">Query Optimization</li>
+            <li class="skill-pill">Offline-First Caching</li>
+            <li class="skill-pill">Session Management</li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal" data-reveal-delay="90">
+          <div class="skill-card-top">
+            <span>Developer toolchain</span>
+            <span aria-hidden="true" class="skill-card-idx">05</span>
+          </div>
+          <h3 class="skill-card-title">Tools &amp; DevOps</h3>
+          <p class="skill-card-note">Version control, build automation, and deployment.</p>
+          <ul class="skill-pills">
+            <li class="skill-pill">Android Studio</li>
+            <li class="skill-pill">Gradle (Kotlin DSL)</li>
+            <li class="skill-pill">Git &amp; GitHub</li>
+            <li class="skill-pill">VS Code</li>
+            <li class="skill-pill">XAMPP</li>
+            <li class="skill-pill">Vercel &amp; Netlify</li>
+            <li class="skill-pill">APK Packaging &amp; Signing</li>
+          </ul>
+        </article>
+
+        <article class="workflow-card reveal" data-reveal-delay="180">
+          <p class="workflow-eyebrow">Native Android &amp; architecture</p>
+          <h3 class="workflow-title">Follow the thinking.</h3>
+          <ol class="workflow-steps">
+            <li>
+              <span>01</span>
+              Architect data flow (MVVM + Room Entities &amp; DAO)
+            </li>
+            <li>
+              <span>02</span>
+              Compose reactive UI (Material 3 &amp; Kinetic Obsidian)
+            </li>
+            <li>
+              <span>03</span>
+              Ship verified release APK with Keystore hardening
+            </li>
+          </ol>
+          <a href="#terminal" class="workflow-link" id="jump-to-terminal">
+            Inspect the stack in the terminal
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 — INTERACTIVE SHELL (yogi@atelier:~$)
+         ===================================================================== -->
+    <section id="terminal" class="container section-pad">
+      <div class="section-label">
+        <span><span class="section-label-idx">05</span> / Interactive shell</span>
+        <span class="section-label-note">Simulated &middot; No real execution</span>
+      </div>
+
+      <div class="terminal-grid">
+        <div class="terminal-intro reveal">
+          <h2 class="section-heading">
+            Inspect the stack.
+            <span class="accent-text">Ask anything.</span>
+          </h2>
+          <p class="terminal-copy">
+            A simulated shell. Type commands, hit Tab to autocomplete, or tap a quick pill to explore my stack, projects, and availability.
+          </p>
+          <dl class="terminal-hints">
+            <div class="terminal-hint-row">
+              <dt>&uarr; &darr; / Tab</dt>
+              <dd>History &amp; command autocomplete</dd>
+            </div>
+            <div class="terminal-hint-row">
+              <dt>help</dt>
+              <dd>List everything the shell understands</dd>
+            </div>
+            <div class="terminal-hint-row">
+              <dt>open zenda</dt>
+              <dd>Jump straight to any project (e.g. meridian, humanizeai)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="terminal-col reveal" data-reveal-delay="120">
+          <div
+            id="terminal-shell"
+            class="terminal-shell"
+            role="region"
+            aria-label="Interactive terminal simulator"
+          >
+            <div class="terminal-bar">
+              <span aria-hidden="true" class="terminal-dots"><span></span><span></span><span></span></span>
+              <span class="terminal-title">yogi@atelier:~</span>
+              <span class="terminal-badge">Simulated</span>
+            </div>
+
+            <div class="terminal-quick" aria-label="Quick command shortcuts">
+              <button type="button" class="quick-cmd" data-cmd="whoami">whoami</button>
+              <button type="button" class="quick-cmd" data-cmd="cat skills.json">cat skills.json</button>
+              <button type="button" class="quick-cmd" data-cmd="ls projects/">ls projects/</button>
+              <button type="button" class="quick-cmd" data-cmd="git log --oneline">git log --oneline</button>
+              <button type="button" class="quick-cmd" data-cmd="sudo hire-intern yogi">sudo hire-intern yogi</button>
+              <button type="button" class="quick-cmd" data-cmd="brew coffee">brew coffee</button>
+              <button type="button" class="quick-cmd" data-cmd="clear">clear</button>
+            </div>
+
+            <div
+              id="terminal-output"
+              class="terminal-output"
+              role="log"
+              aria-live="polite"
+              aria-label="Terminal output"
+              tabindex="0"
+            >
+              <div class="term-line term-line--muted">Zenda shell v1.1 &middot; simulated, no real execution.</div>
+              <div class="term-line term-line--muted">Type `help` to list commands or press Tab to autocomplete.</div>
+              <span aria-hidden="true" class="term-caret" id="terminal-caret"></span>
+            </div>
+
+            <form id="terminal-form" class="terminal-form">
+              <label for="terminal-input" class="terminal-prompt">
+                <span class="sr-only">Enter a terminal command. Prompt: </span>
+                <span aria-hidden="true" class="terminal-prompt-full">yogi@atelier:~$</span>
+                <span aria-hidden="true" class="terminal-prompt-short">$</span>
+              </label>
+              <input
+                id="terminal-input"
+                type="text"
+                class="terminal-input"
+                placeholder="type a command..."
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+              >
+              <button type="submit" class="terminal-run">Run</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 — CONTACT & FOOTER
+         ===================================================================== -->
+    <section id="contact" class="container contact-section">
+      <div class="section-label">
+        <span><span class="section-label-idx">06</span> / The next chapter</span>
+        <span class="section-label-note">Let&apos;s make it matter</span>
+      </div>
+
+      <div class="reveal">
+        <p class="availability-pill">
+          <span aria-hidden="true" class="availability-dot"></span>
+          Immediate &middot; Open to full-time software internships
+        </p>
+
+        <h2 class="contact-headline">
+          Something great starts with
+          <span class="accent-text">a hello.</span>
+        </h2>
+
+        <div class="contact-actions">
+          <button
+            type="button"
+            id="copy-email-btn"
+            class="pill-btn pill-btn--outline pill-btn--lg copy-email-btn"
+            data-email="yogikarena7@gmail.com"
+            aria-label="Copy email address yogikarena7@gmail.com"
+          >
+            <span id="copy-email-label">yogikarena7@gmail.com</span>
+            <svg id="copy-email-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/>
+              <path d="M10.5 5.5V3.8A1.3 1.3 0 0 0 9.2 2.5H3.8A1.3 1.3 0 0 0 2.5 3.8v5.4a1.3 1.3 0 0 0 1.3 1.3h1.7" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <span role="status" aria-live="polite" class="sr-only" id="copy-email-status"></span>
+
+          <a href="mailto:yogikarena7@gmail.com" class="pill-btn pill-btn--lg">
+            Send email
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <p class="contact-note">
+          Android engineering, AI integration, spatial WebGL, and full-stack software development. If you are looking for an ambitious intern who ships clean, verified code, I would love to connect.
+        </p>
+      </div>
+
+      <footer class="site-footer">
+        <div class="footer-top">
+          <a href="#top" class="footer-brand">
+            Yogi Karena<span class="accent-text">.</span>
+          </a>
+
+          <ul class="footer-socials">
+            <li>
+              <a href="https://www.linkedin.com/in/yogi-karena-7b4467430" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/yogikarena7-maker" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:yogikarena7@gmail.com">
+                Email
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+          </ul>
+
+          <a href="#top" class="back-to-top" aria-label="Back to top">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Yogi Karena</span>
+          <span>Built with intent. Architectural precision.</span>
+          <span>Rajkot, Gujarat, India &rarr; The world</span>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Project Architecture & Full-Preview Inspector Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-panel">
+      <div class="modal-head">
+        <span class="modal-kicker" id="modal-kicker">Project Inspector</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project preview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-gallery-tabs" id="modal-gallery-tabs" hidden></div>
+        <div class="modal-stage">
+          <img id="modal-image" src="" alt="">
+        </div>
+        <div>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-desc" id="modal-desc"></p>
+        </div>
+        <ul class="tag-list" id="modal-tags"></ul>
+        <div class="modal-arch" id="modal-arch" hidden>
+          <p class="modal-arch-label" id="modal-arch-label"></p>
+          <p class="modal-arch-text" id="modal-arch-text"></p>
+        </div>
+        <div class="project-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Custom Cursor -->
+  <div class="cursor" id="custom-cursor" aria-hidden="true">
+    <span class="cursor-text" id="cursor-text"></span>
+  </div>
+
+  <!-- Three.js 3D Kinetic Obsidian Core & Orbiting Rings (Restored from hero-scene.tsx) -->
+  <script type="module">
+    import * as THREE from 'https://esm.sh/three@0.170.0';
+    import { RoomEnvironment } from 'https://esm.sh/three@0.170.0/examples/jsm/environments/RoomEnvironment.js';
+    import { mergeVertices } from 'https://esm.sh/three@0.170.0/examples/jsm/utils/BufferGeometryUtils.js';
+
+    const wrap = document.getElementById('hero-canvas-wrap');
+    const canvas = document.getElementById('hero-webgl');
+    if (wrap && canvas) {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const ACCENT = 0xff6a2b;
+      const BONE = 0xf2ece4;
+
+      function seededRandom(seed) {
+        let state = seed;
+        return () => {
+          state = (state + 0x6d2b79f5) | 0;
+          let value = Math.imul(state ^ (state >>> 15), 1 | state);
+          value = (value + Math.imul(value ^ (value >>> 7), 61 | value)) ^ value;
+          return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+
+      const renderer = new THREE.WebGLRenderer({
+        canvas,
+        antialias: true,
+        alpha: true,
+        powerPreference: 'high-performance',
+      });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.15;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
+      camera.position.set(0, 0, 8);
+
+      const pmrem = new THREE.PMREMGenerator(renderer);
+      const envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+      scene.environment = envTex;
+
+      const ambient = new THREE.AmbientLight(0xffffff, 0.3);
+      const dirLight = new THREE.DirectionalLight(0xfff1e0, 1.35);
+      dirLight.position.set(4, 5, 3);
+      const orangeLight = new THREE.PointLight(ACCENT, 34, 24);
+      orangeLight.position.set(-3, 2, 4);
+      const rimLight = new THREE.PointLight(0xff8a4c, 16, 20);
+      rimLight.position.set(3, 4, -3);
+      scene.add(ambient, dirLight, orangeLight, rimLight);
+
+      const root = new THREE.Group();
+      scene.add(root);
+
+      // Faceted Obsidian Core
+      const coreGroup = new THREE.Group();
+      const baseIco = new THREE.IcosahedronGeometry(1, 1);
+      baseIco.deleteAttribute('uv');
+      baseIco.deleteAttribute('normal');
+      const coreGeo = mergeVertices(baseIco, 1e-4);
+      baseIco.dispose();
+
+      const randCore = seededRandom(11);
+      const posAttr = coreGeo.attributes.position;
+      const v = new THREE.Vector3();
+      for (let i = 0; i < posAttr.count; i++) {
+        v.fromBufferAttribute(posAttr, i);
+        v.multiplyScalar(0.82 + randCore() * 0.34);
+        posAttr.setXYZ(i, v.x, v.y * 1.24, v.z);
+      }
+      coreGeo.computeVertexNormals();
+
+      const coreMat = new THREE.MeshPhysicalMaterial({
+        color: 0x0c0b0b,
+        metalness: 0.92,
+        roughness: 0.16,
+        clearcoat: 1,
+        clearcoatRoughness: 0.12,
+        envMapIntensity: 1.6,
+        flatShading: true,
+      });
+      const coreMesh = new THREE.Mesh(coreGeo, coreMat);
+      const coreEdges = new THREE.LineSegments(
+        new THREE.EdgesGeometry(coreGeo, 1),
+        new THREE.LineBasicMaterial({ color: ACCENT, transparent: true, opacity: 0.58 })
+      );
+      coreEdges.scale.setScalar(1.003);
+      coreGroup.add(coreMesh, coreEdges);
+      root.add(coreGroup);
+
+      // Outer Wireframe Shell
+      const shellSrc = new THREE.IcosahedronGeometry(1.55, 1);
+      const shellLines = new THREE.LineSegments(
+        new THREE.EdgesGeometry(shellSrc, 1),
+        new THREE.LineBasicMaterial({ color: BONE, transparent: true, opacity: 0.13 })
+      );
+      shellSrc.dispose();
+      root.add(shellLines);
+
+      // 3 Tilted Orbital Rings + Accent Spheres
+      const ORBITS = [
+        { radius: 1.95, tilt: [1.15, 0.2, 0], speed: 0.22, color: BONE, opacity: 0.22 },
+        { radius: 2.2, tilt: [1.45, -0.55, 0.3], speed: -0.15, color: ACCENT, opacity: 0.65 },
+        { radius: 2.45, tilt: [0.75, 0.9, -0.2], speed: 0.1, color: BONE, opacity: 0.14 },
+      ];
+      const orbitSpinners = ORBITS.map((cfg) => {
+        const tiltGroup = new THREE.Group();
+        tiltGroup.rotation.set(...cfg.tilt);
+        const spinGroup = new THREE.Group();
+
+        const ring = new THREE.Mesh(
+          new THREE.TorusGeometry(cfg.radius, 0.007, 8, 180),
+          new THREE.MeshBasicMaterial({ color: cfg.color, transparent: true, opacity: cfg.opacity })
+        );
+        const node = new THREE.Mesh(
+          new THREE.SphereGeometry(0.052, 16, 16),
+          new THREE.MeshBasicMaterial({ color: ACCENT, toneMapped: false })
+        );
+        node.position.set(cfg.radius, 0, 0);
+
+        spinGroup.add(ring, node);
+        tiltGroup.add(spinGroup);
+        root.add(tiltGroup);
+        return { spinGroup, speed: cfg.speed };
+      });
+
+      // Floating Metallic Shards & Bone Dust
+      const fieldGroup = new THREE.Group();
+      const SHARD_COUNT = 42;
+      const shardGeo = new THREE.TetrahedronGeometry(1, 0);
+      const shardMat = new THREE.MeshStandardMaterial({
+        color: 0x1c1917,
+        metalness: 1,
+        roughness: 0.2,
+        flatShading: true,
+      });
+      const shards = new THREE.InstancedMesh(shardGeo, shardMat, SHARD_COUNT);
+      const randShard = seededRandom(7);
+      const dummy = new THREE.Object3D();
+      for (let i = 0; i < SHARD_COUNT; i++) {
+        dummy.position.setFromSphericalCoords(
+          2.1 + randShard() * 1.5,
+          Math.acos(2 * randShard() - 1),
+          randShard() * Math.PI * 2
+        );
+        dummy.rotation.set(randShard() * Math.PI, randShard() * Math.PI, randShard() * Math.PI);
+        dummy.scale.setScalar(0.025 + randShard() * 0.07);
+        dummy.updateMatrix();
+        shards.setMatrixAt(i, dummy.matrix);
+      }
+      shards.instanceMatrix.needsUpdate = true;
+      fieldGroup.add(shards);
+
+      const DUST_COUNT = 520;
+      const dustPositions = new Float32Array(DUST_COUNT * 3);
+      const randDust = seededRandom(21);
+      const p = new THREE.Vector3();
+      for (let i = 0; i < DUST_COUNT; i++) {
+        p.setFromSphericalCoords(
+          2.4 + randDust() * 4,
+          Math.acos(2 * randDust() - 1),
+          randDust() * Math.PI * 2
+        );
+        dustPositions.set([p.x, p.y, p.z], i * 3);
+      }
+      const dustGeo = new THREE.BufferGeometry();
+      dustGeo.setAttribute('position', new THREE.BufferAttribute(dustPositions, 3));
+      const dustPoints = new THREE.Points(
+        dustGeo,
+        new THREE.PointsMaterial({
+          color: BONE,
+          size: 0.02,
+          sizeAttenuation: true,
+          transparent: true,
+          opacity: 0.5,
+          depthWrite: false,
+        })
+      );
+      fieldGroup.add(dustPoints);
+      root.add(fieldGroup);
+
+      // Sizing & Viewport Projection
+      let viewWidth = 6;
+      let viewHeight = 4;
+      let compact = false;
+
+      function resizeScene() {
+        const w = wrap.clientWidth || window.innerWidth;
+        const h = wrap.clientHeight || window.innerHeight;
+        compact = w < 768;
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+        const vFov = THREE.MathUtils.degToRad(camera.fov);
+        viewHeight = 2 * Math.tan(vFov / 2) * camera.position.z;
+        viewWidth = viewHeight * camera.aspect;
+      }
+      resizeScene();
+      window.addEventListener('resize', resizeScene, { passive: true });
+
+      const motion = { pointerX: 0, pointerY: 0, scroll: 0 };
+      window.addEventListener(
+        'pointermove',
+        (e) => {
+          motion.pointerX = (e.clientX / window.innerWidth) * 2 - 1;
+          motion.pointerY = -((e.clientY / window.innerHeight) * 2 - 1);
+        },
+        { passive: true }
+      );
+      window.addEventListener(
+        'scroll',
+        () => {
+          motion.scroll = Math.min(window.scrollY / window.innerHeight, 1);
+        },
+        { passive: true }
+      );
+
+      let inView = true;
+      const viewObserver = new IntersectionObserver(([entry]) => {
+        inView = entry.isIntersecting;
+      });
+      viewObserver.observe(wrap);
+
+      let settled = false;
+      let lastTime = performance.now();
+
+      function renderFrame(now) {
+        requestAnimationFrame(renderFrame);
+        if (!inView) {
+          lastTime = now;
+          return;
+        }
+        const delta = Math.min((now - lastTime) / 1000, 0.05);
+        lastTime = now;
+
+        const targetX = (compact ? 0 : viewWidth * 0.25) + motion.pointerX * 0.18;
+        const targetY =
+          viewHeight * (compact ? 0.2 : 0.14) + motion.pointerY * 0.12 + motion.scroll * 1.1;
+        const targetScale = (compact ? 0.56 : 0.82) * (1 - motion.scroll * 0.2);
+        const targetRotY = motion.pointerX * 0.45 + motion.scroll * 1.4;
+        const targetRotX = -motion.pointerY * 0.3 + motion.scroll * 0.5;
+
+        if (!settled) {
+          settled = true;
+          root.position.set(targetX, targetY, 0);
+          root.scale.setScalar(targetScale);
+          root.rotation.set(targetRotX, targetRotY, 0);
+        } else {
+          root.position.x = THREE.MathUtils.damp(root.position.x, targetX, 4, delta);
+          root.position.y = THREE.MathUtils.damp(root.position.y, targetY, 4, delta);
+          root.scale.setScalar(THREE.MathUtils.damp(root.scale.x, targetScale, 4, delta));
+          root.rotation.y = THREE.MathUtils.damp(root.rotation.y, targetRotY, 3, delta);
+          root.rotation.x = THREE.MathUtils.damp(root.rotation.x, targetRotX, 3, delta);
+        }
+
+        if (!reduceMotion) {
+          coreGroup.rotation.y += delta * 0.16;
+          coreGroup.rotation.x += delta * 0.05;
+          shellLines.rotation.y -= delta * 0.08;
+          shellLines.rotation.z += delta * 0.035;
+          fieldGroup.rotation.y += delta * 0.025;
+          orbitSpinners.forEach((o) => {
+            o.spinGroup.rotation.z += delta * o.speed;
+          });
+        }
+
+        renderer.render(scene, camera);
+      }
+
+      requestAnimationFrame(renderFrame);
+    }
+  </script>
+</body>
+</html>
