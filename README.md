@@ -2,7 +2,7 @@
 
 An earlier personal portfolio showcasing native Android apps, AI tooling, PHP/MySQL platforms, and interactive 3D WebGL experiments.
 
-> **Latest Portfolio:** My primary portfolio (**Yogi Creation / YK**) is live at [ykcreation-portfolio.vercel.app](https://ykcreation-portfolio.vercel.app).
+> **Latest Portfolio:** My primary portfolio (**Yogi Creation / YK**) is live at [ykcreation-portfolio.vercel.app](https://ykcreation-portfolio.vercel.app) — source repo: [`yogikarena7-maker/yk-creation-portfolio`](https://github.com/yogikarena7-maker/yk-creation-portfolio).
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://yogidev-portfolio.vercel.app)
 [![Primary Portfolio](https://img.shields.io/badge/Main%20Portfolio-Yogi%20Creation%20(YK)-ffae21?style=flat-square)](https://ykcreation-portfolio.vercel.app)
